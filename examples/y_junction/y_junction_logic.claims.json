@@ -1,0 +1,120 @@
+[
+  {
+    "id": "yj.inlet-angle",
+    "title": "Inlet channels meet the merge at 30 degrees",
+    "informal": "Inlet angle: 30 degrees from horizontal.",
+    "lean": {
+      "statement": "arctan (L * tan (pi/6) / L) = pi/6",
+      "status": "unchecked"
+    },
+    "quantities": [
+      {
+        "name": "inlet_angle_deg",
+        "unit": "deg",
+        "value": 30,
+        "source": "scene"
+      }
+    ],
+    "bindings": [
+      {
+        "id": "yj.inlet-angle.draw",
+        "quantity": "inlet_angle_deg",
+        "plain_words": "The top angled wall meets the top horizontal wall at 30 degrees on screen.",
+        "measure": {
+          "kind": "angle",
+          "args": {
+            "a": "wall_top_inlet",
+            "b": "wall_top_angled"
+          }
+        },
+        "relation": "within"
+      }
+    ]
+  },
+  {
+    "id": "yj.amp-vs-phase",
+    "title": "Outlet amplitude follows 2|cos(phi/2)|",
+    "informal": "Two equal waves with phase difference phi combine to amplitude 2A|cos(phi/2)|: 2A in phase, 0 at 180 degrees.",
+    "lean": {
+      "statement": "amp phi A = 2 * |Real.cos (phi / 2)| * A",
+      "status": "unchecked"
+    },
+    "quantities": [
+      {
+        "name": "curve_dev",
+        "unit": "1",
+        "value": 0.0,
+        "source": "scene"
+      },
+      {
+        "name": "amp_ratio_pi",
+        "unit": "1",
+        "value": 0.0,
+        "source": "scene"
+      }
+    ],
+    "bindings": [
+      {
+        "id": "yj.amp-vs-phase.curve",
+        "quantity": "curve_dev",
+        "plain_words": "Across 11 phase offsets from 0 to where the sweep ends, the sim's peak outlet pressure (relative to in-phase) stays within 0.05 of |cos(phi/2)|, with phi the phase the sweep really applies.",
+        "measure": {
+          "kind": "data",
+          "target": "amp_curve_dev"
+        },
+        "relation": "within",
+        "tol": {
+          "abs": 0.05
+        }
+      },
+      {
+        "id": "yj.amp-vs-phase.cancel",
+        "quantity": "amp_ratio_pi",
+        "plain_words": "At the end of the sweep the sim's peak outlet pressure is ~0 relative to in-phase (the destructive case really cancels).",
+        "measure": {
+          "kind": "data",
+          "target": "amp_end_ratio"
+        },
+        "relation": "within",
+        "tol": {
+          "abs": 0.05
+        }
+      }
+    ]
+  },
+  {
+    "id": "yj.phi-label",
+    "title": "Displayed phi equals applied phase shift",
+    "informal": "The sweep label reads phi = 180 degrees at the end.",
+    "lean": {
+      "statement": "phase_deg shift_steps steps_per_period = shift_steps / steps_per_period * 360",
+      "status": "unchecked"
+    },
+    "quantities": [
+      {
+        "name": "phi_applied_end",
+        "unit": "deg",
+        "source": "probe",
+        "probe": "applied_phase_end"
+      }
+    ],
+    "bindings": [
+      {
+        "id": "yj.phi-label.end",
+        "quantity": "phi_applied_end",
+        "plain_words": "The number in the on-screen phi label at the end equals the degrees of drive period the sweep actually shifted.",
+        "measure": {
+          "kind": "text_equals",
+          "target": "phase_text",
+          "args": {
+            "at": "last"
+          }
+        },
+        "relation": "within",
+        "tol": {
+          "abs": 1.0
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "euclid.i1",
+    "title": "On any segment AB an equilateral triangle can be built (Euclid, Elements I.1)",
+    "informal": "Draw a circle centred at A through B and a circle centred at B through A. They meet at C, and triangle ABC has all three sides equal.",
+    "lean": {
+      "file": "Euclid.lean",
+      "decl": "Euclid.equilateral",
+      "axioms": "explain",
+      "axiom_notes": {
+        "Point": "a point in the plane (left undefined on purpose)",
+        "Cong": "Cong a b c d: segment ab is the same length as segment cd",
+        "cn1": "Common Notion 1: two things equal to a third are equal",
+        "cong_symm": "equality works both ways: ab = cd means cd = ab",
+        "cong_swap": "segment ab and segment ba are the same segment",
+        "circles_meet": "two circles, each through the other's centre, meet"
+      }
+    },
+    "quantities": [
+      {
+        "name": "one",
+        "unit": "1",
+        "source": "scene",
+        "value": 1
+      },
+      {
+        "name": "sixty",
+        "unit": "deg",
+        "source": "scene",
+        "value": 60
+      }
+    ],
+    "bindings": [
+      {
+        "id": "euclid.i1.ac-ab",
+        "quantity": "one",
+        "relation": "within",
+        "plain_words": "Side AC is drawn the same length as side AB.",
+        "measure": {
+          "kind": "length_ratio",
+          "args": {
+            "a": "AC",
+            "b": "AB"
+          }
+        }
+      },
+      {
+        "id": "euclid.i1.bc-ab",
+        "quantity": "one",
+        "relation": "within",
+        "plain_words": "Side BC is drawn the same length as side AB.",
+        "measure": {
+          "kind": "length_ratio",
+          "args": {
+            "a": "BC",
+            "b": "AB"
+          }
+        }
+      },
+      {
+        "id": "euclid.i1.radius-a",
+        "quantity": "one",
+        "relation": "within",
+        "plain_words": "The circle centred at A has radius AB (it passes through B).",
+        "measure": {
+          "kind": "radius_ratio",
+          "args": {
+            "circle": "circ_A",
+            "line": "AB"
+          }
+        }
+      },
+      {
+        "id": "euclid.i1.radius-b",
+        "quantity": "one",
+        "relation": "within",
+        "plain_words": "The circle centred at B has radius AB (it passes through A).",
+        "measure": {
+          "kind": "radius_ratio",
+          "args": {
+            "circle": "circ_B",
+            "line": "AB"
+          }
+        }
+      },
+      {
+        "id": "euclid.i1.c-on-a",
+        "quantity": "one",
+        "relation": "within",
+        "plain_words": "Point C really lies on the circle centred at A.",
+        "measure": {
+          "kind": "on_circle",
+          "args": {
+            "point": "pt_C",
+            "circle": "circ_A"
+          }
+        }
+      },
+      {
+        "id": "euclid.i1.c-on-b",
+        "quantity": "one",
+        "relation": "within",
+        "plain_words": "Point C really lies on the circle centred at B.",
+        "measure": {
+          "kind": "on_circle",
+          "args": {
+            "point": "pt_C",
+            "circle": "circ_B"
+          }
+        }
+      },
+      {
+        "id": "euclid.i1.angle-a",
+        "quantity": "sixty",
+        "relation": "within",
+        "plain_words": "Bonus, not proved by Lean here: the angle at A looks like 60 degrees, as an equilateral triangle needs.",
+        "measure": {
+          "kind": "angle",
+          "args": {
+            "a": "AB",
+            "b": "AC"
+          }
+        }
+      },
+      {
+        "id": "euclid.i1.angle-b",
+        "quantity": "sixty",
+        "relation": "within",
+        "plain_words": "Bonus: the angle at B looks like 60 degrees.",
+        "measure": {
+          "kind": "angle",
+          "args": {
+            "a": "AB",
+            "b": "BC"
+          }
+        }
+      },
+      {
+        "id": "euclid.i1.angle-c",
+        "quantity": "sixty",
+        "relation": "within",
+        "plain_words": "Bonus: the angle at C looks like 60 degrees.",
+        "measure": {
+          "kind": "angle",
+          "args": {
+            "a": "AC",
+            "b": "BC"
+          }
+        }
+      },
+      {
+        "id": "euclid.i1.card",
+        "quantity": "one",
+        "relation": "within",
+        "plain_words": "The statement on the Lean card is exactly the one Lean printed (not retyped).",
+        "measure": {
+          "kind": "text_is_statement",
+          "target": "lean_stmt"
+        }
+      }
+    ]
+  }
+]

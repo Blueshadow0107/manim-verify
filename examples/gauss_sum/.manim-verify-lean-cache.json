@@ -1,0 +1,43 @@
+{
+ "44a17267c848292172cbddbb29060574416134f495c0af8315d107f9bf1ecb8d": {
+  "status": "proved",
+  "statement": "two_mul_tri : \u2200 (n : Nat), 2 * tri n = n * (n + 1)",
+  "note": "lean ran"
+ },
+ "14a32659d0714881720877ae0c8c2f526f5bbdb1c7fce260cc8d49aaf98e2a29": {
+  "value": 21.0
+ },
+ "da049a033bdac91ca0b7331799108da17086f885f8a848f16403e04004007b26": {
+  "value": 42.0
+ },
+ "a154db755778bbab4ee0308d11b8950ac3fec49deaa6ce23e2f532502955d9c8": {
+  "value": 7.0
+ },
+ "5372c16425a47adc744b44beffabc9d15d7245197851d7f8e8b81a3d328bb084": {
+  "value": 6.0
+ },
+ "28d53dfd323c5bd76c89960ae8b508ec81abe959ba8feec5361abc5854f7214d": {
+  "value": 5050.0
+ },
+ "bfcec4de2ba0e90e36f1e9a6833447eda089009701522e5751ecd0303790a11c": {
+  "status": "proved",
+  "statement": "two_mul_tri : \u2200 (n : Nat), 2 * tri n = n * (n + 1)",
+  "axioms": [],
+  "note": "lean ran"
+ },
+ "5c7c3a43ce7dcb395270efcadc363448a21ca0c0f1ff2d2dc7f48a927bd0308a": {
+  "value": 5050.0
+ },
+ "cebebc9f938d409fb22a72a5f177be0bc8458207d270558f1e1332b6952a009f": {
+  "value": 21.0
+ },
+ "089fcfc750f779e6987ed6176bf7d80e4f8fcd0f890cb59c038889ceeb0582ca": {
+  "value": 42.0
+ },
+ "93aafd8cfb6e72bf8c7641ae94505a8a5c2c723aef0408ade59495bfae3e6c36": {
+  "value": 7.0
+ },
+ "2a501965b8ba208c0dbad4451a9a5546c5488f8f2dee029118807389d204b0bc": {
+  "value": 6.0
+ }
+}

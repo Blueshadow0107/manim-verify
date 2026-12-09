@@ -1,0 +1,14 @@
+[{
+  "id": "t.angle", "title": "tilted line is 30 deg", "informal": "The tilted line makes 30 degrees with the horizontal.",
+  "lean": {"statement": "tan (pi/6) = 1/sqrt 3", "status": "unchecked"},
+  "quantities": [{"name": "ang", "unit": "deg", "value": 30, "source": "scene"},
+                 {"name": "r_end", "unit": "1", "value": 0.25, "source": "scene"},
+                 {"name": "lbl_num", "unit": "deg", "value": 30, "source": "scene"}],
+  "bindings": [
+    {"id": "t.angle.draw", "quantity": "ang", "plain_words": "Line t meets line h at 30 degrees on screen.",
+     "measure": {"kind": "angle", "args": {"a": "h", "b": "t"}}, "relation": "within"},
+    {"id": "t.label", "quantity": "lbl_num", "plain_words": "The label shows 30.",
+     "measure": {"kind": "text_equals", "target": "lbl"}, "relation": "within"},
+    {"id": "t.probe", "quantity": "r_end", "plain_words": "Probe ratio ends at a quarter of its start.",
+     "measure": {"kind": "data", "target": "ratio", "args": {"at": "last", "normalise_to": "first"}}, "relation": "within", "tol": {"abs": 0.01}}
+  ]}]

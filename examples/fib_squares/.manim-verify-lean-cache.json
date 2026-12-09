@@ -1,0 +1,133 @@
+{
+ "581786a14e3fc00985b689b9f00e7130b06fd1058fc99bc34f190d7ca35daa5e": {
+  "status": "proved",
+  "statement": "sumSq_eq : \u2200 (n : Nat), sumSq n = fib n * fib (n + 1)",
+  "note": "lean ran"
+ },
+ "7eefb33f1bfbf5944c05c643ef73622193f2e5244f9020465fdfbeda12b3b819": {
+  "value": 1.0
+ },
+ "f13f8ced8d66415d001982469e7fcbcedbea8f02c8242c02929161b0174cffaa": {
+  "value": 1.0
+ },
+ "3475a2aae00ef7929c13bc759e5284c85e8d84a1d87eb9c1bb725724c0480e7a": {
+  "value": 1.0
+ },
+ "988e2157533a19a899b43d5141ece2446a5ae622a5029e3c8181e4b61e32f516": {
+  "value": 1.0
+ },
+ "a3618db2534d0c09e09b4135fb24ad9bf916a100fe6667700dcc0582d8a98d4a": {
+  "value": 2.0
+ },
+ "af2322baa05f4da21ac112fcd949f7e0d6dad41040c656587dbafac81084e41c": {
+  "value": 4.0
+ },
+ "9ec31592d9378c403f3927e3640dd1e0661d6ae7c4f0a27770462a9669e01899": {
+  "value": 3.0
+ },
+ "16ab3b91d0bab99e5ac7846f595e361b9cc225adc8e60ff8577b60cc7a84e1f3": {
+  "value": 9.0
+ },
+ "4fa2d4a736a7591133d2829e2a9ad5daa962329c60df05251007eb3d795ef732": {
+  "value": 5.0
+ },
+ "3805c33ee1c005a9c6102e90cf39f5acb198cd8c1fdfcca10241c11cdc2c33c3": {
+  "value": 25.0
+ },
+ "12f7eca3f8f58ed066a21e7d909a9d9b70d091043aca3f4ebcf9f8e38555c479": {
+  "value": 8.0
+ },
+ "317af80434e040261082af947145b705027a8f6fa6020cb5faf4ff59320d8ef4": {
+  "value": 64.0
+ },
+ "b7c8e71f952d6a17c1a6b6f5cd5d16cc037d77fc0a517736094ac7fe2885be5c": {
+  "value": 13.0
+ },
+ "9e9af75578b4ecb471a0a88e98eb65691f775df170eb5a2ae5f9578322ce5e28": {
+  "value": 169.0
+ },
+ "c96a3d93039c3d22e2ed33c45eb8ce4c0ef29505b72e4fe81cf123f390afc035": {
+  "value": 21.0
+ },
+ "ee9efda488f33cc9aedad14280e526aa2a55bdc476a2185c42d516c16e6913db": {
+  "value": 441.0
+ },
+ "bc253c941d559cddb5255bb2d6f8f296cacb45911ee6c9179b66c9e2ed848a95": {
+  "value": 34.0
+ },
+ "328ab166937414ba28c62e5610a8afd3785aee26eb1f5e744bfa0abb02173ba2": {
+  "value": 714.0
+ },
+ "102c350b29eadf67914d2c40e6875a9d2011e48274eb9b74fb1c859b83be36b9": {
+  "value": 714.0
+ },
+ "3e51386e3eb02c179619c072ead249a3e43ca11ad5b8e8554844e6fd9248dae2": {
+  "value": 74049690.0
+ },
+ "fb36a0202bcda0c8cf3842be89626b7944cba780043bfc19eb5d4561dc72cf71": {
+  "status": "proved",
+  "statement": "sumSq_eq : \u2200 (n : Nat), sumSq n = fib n * fib (n + 1)",
+  "axioms": [],
+  "note": "lean ran"
+ },
+ "276cb18e46e12d656eeea25bf0dc14ce7304eb713b9cec029d36d3be7bb72d6a": {
+  "value": 1.0
+ },
+ "7f05083cdc724eff7ccd970e1edc37ae1d9b53ca3e9e767275676c166b992b84": {
+  "value": 1.0
+ },
+ "ee9068e552b370cd33c85678d46f506558c6ac291bfaadb1a207e8763cfeadaa": {
+  "value": 1.0
+ },
+ "6a7df5ee45084bbe19df1befe364eb640d9a8e0e320fe8356853e82939b81608": {
+  "value": 1.0
+ },
+ "91ed3bd6aedf6ed7ad705899ed879fc514544cae37c4859033558451c33986d9": {
+  "value": 2.0
+ },
+ "7091dc03e8c39b224a9c7b1c245d77c54b0550e527b412338ae9d2ab88b1d484": {
+  "value": 4.0
+ },
+ "1d7580b0571255adbcdf4d37722f383818d8ec0b53e0776b4f0420a5a72ded23": {
+  "value": 3.0
+ },
+ "23c2c976ff210e3daa8ef3ae68e53cc6f4eeb9cf2b3fc772b3703ba0816f3868": {
+  "value": 9.0
+ },
+ "56a9a9a05e6125bde5980457c2116e86ba9fa3713fb19037f6363ada4d41294f": {
+  "value": 5.0
+ },
+ "cceea47c97aa9c6bc343284393987c9caadbb74f2037e8470f5c4149cdcb30cf": {
+  "value": 25.0
+ },
+ "a490ea3007bd9ba23eeefe3c1a58287b90582cbcd3a41ddc445aa5bdc2f0a89e": {
+  "value": 8.0
+ },
+ "602453c4a7922a8a6c08c998829c548f040478bef14668f034f37c90566488ed": {
+  "value": 64.0
+ },
+ "f1bd9381172874b575b516b61f29188a3716d35f9da791dcf0de82cf0afe066f": {
+  "value": 13.0
+ },
+ "f2530368ee160973dd1c85d5fdce4e327e7a16a71f7cea15835fdc50d223b38f": {
+  "value": 169.0
+ },
+ "8ac9fdd9d2d1822c77ea53e1b0fe302696a767d1d254919e7664102f470efb82": {
+  "value": 21.0
+ },
+ "db9690db50d56b0fabd3edfd1b5afe5561eebc847268352bf38d7f3c799898e8": {
+  "value": 441.0
+ },
+ "48568a8a2c63d11f4bedea9950ce3e6f3e3b0a1e7ab17c2c318c4ab8d78d1d5e": {
+  "value": 34.0
+ },
+ "89f9ca1a205350945207adc1105cad938bb2939f57b8ca33e5c700b71e3f66d0": {
+  "value": 714.0
+ },
+ "c62e44cd0574caac621494204861296a7dd8d6b8fa31d3713ce024382ad6a01c": {
+  "value": 714.0
+ },
+ "1285606c7cabfa93613a0711e8e20823d640472fd71d0a61c46b6d00ddb4b9ac": {
+  "value": 74049690.0
+ }
+}

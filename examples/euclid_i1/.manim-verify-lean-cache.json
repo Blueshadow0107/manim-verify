@@ -1,0 +1,28 @@
+{
+ "618368c4dc801f6d80a9de5c199157699e42e42e589f19533047957e46242b92": {
+  "status": "axioms_extra",
+  "statement": "",
+  "axioms": [
+   "Cong",
+   "Point",
+   "circles_meet",
+   "cn1",
+   "cong_swap",
+   "cong_symm"
+  ],
+  "note": "lean ran"
+ },
+ "a41f4695d53617fd03a964723f0a70760cde74a158333a88432e4b76d50868c9": {
+  "status": "axioms_extra",
+  "statement": "equilateral : \u2200 (a b : Point), a \u2260 b \u2192 \u2203 c, Cong a b a c \u2227 Cong a b b c",
+  "axioms": [
+   "Cong",
+   "Point",
+   "circles_meet",
+   "cn1",
+   "cong_swap",
+   "cong_symm"
+  ],
+  "note": "lean ran"
+ }
+}

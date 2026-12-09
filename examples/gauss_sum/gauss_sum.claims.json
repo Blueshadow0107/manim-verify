@@ -1,0 +1,56 @@
+[
+  {
+    "id": "g.shape", "title": "Two staircases of 1..6 dots fit into a 6 x 7 rectangle",
+    "informal": "Stack 1+2+...+6 dots into a staircase, flip a copy, and the two fit together into a rectangle of 6 rows and 7 columns.",
+    "lean": {"file": "Gauss.lean", "decl": "two_mul_tri"},
+    "quantities": [
+      {"name": "stair_dots", "unit": "dots", "source": "eval", "expr": "tri 6"},
+      {"name": "rect_dots",  "unit": "dots", "source": "eval", "expr": "2 * tri 6"},
+      {"name": "rect_cols",  "unit": "dots", "source": "eval", "expr": "6 + 1"},
+      {"name": "rect_rows",  "unit": "dots", "source": "eval", "expr": "6"}
+    ],
+    "bindings": [
+      {"id": "g.shape.stair-count", "quantity": "stair_dots", "relation": "within",
+       "plain_words": "The blue staircase has as many dots as Lean says 1+2+3+4+5+6 is.",
+       "measure": {"kind": "count", "args": {"prefix": "stair_"}}},
+      {"id": "g.shape.flip-count", "quantity": "stair_dots", "relation": "within",
+       "plain_words": "The orange flipped copy has the same number of dots as the staircase.",
+       "measure": {"kind": "count", "args": {"prefix": "flip_"}}},
+      {"id": "g.shape.rect-count", "quantity": "rect_dots", "relation": "within",
+       "plain_words": "Both staircases together have twice that many dots (what Lean says 2 x (1+...+6) is).",
+       "measure": {"kind": "count", "args": {"prefix": ["stair_", "flip_"]}}},
+      {"id": "g.shape.cols", "quantity": "rect_cols", "relation": "within",
+       "plain_words": "Together the two staircases are 7 dots wide on screen (6 + 1).",
+       "measure": {"kind": "grid_extent", "args": {"prefix": ["stair_", "flip_"], "axis": "x", "pitch": 0.55}}},
+      {"id": "g.shape.rows", "quantity": "rect_rows", "relation": "within",
+       "plain_words": "Together the two staircases are 6 dots tall on screen.",
+       "measure": {"kind": "grid_extent", "args": {"prefix": ["stair_", "flip_"], "axis": "y", "pitch": 0.55}}},
+      {"id": "g.shape.label-sum", "quantity": "stair_dots", "relation": "within",
+       "plain_words": "The number shown for the staircase total is the one Lean computes.",
+       "measure": {"kind": "text_equals", "target": "sum_label"}},
+      {"id": "g.shape.label-total", "quantity": "rect_dots", "relation": "within",
+       "plain_words": "The number shown for the whole rectangle is the one Lean computes.",
+       "measure": {"kind": "text_equals", "target": "rect_total"}},
+      {"id": "g.shape.label-w", "quantity": "rect_cols", "relation": "within",
+       "plain_words": "The width label on the rectangle matches Lean's 6 + 1.",
+       "measure": {"kind": "text_equals", "target": "w_label"}},
+      {"id": "g.shape.label-h", "quantity": "rect_rows", "relation": "within",
+       "plain_words": "The height label on the rectangle matches 6.",
+       "measure": {"kind": "text_equals", "target": "h_label"}}
+    ]
+  },
+  {
+    "id": "g.formula", "title": "Twice the sum is n(n+1), for every n",
+    "informal": "For any n, twice (1 + 2 + ... + n) equals n x (n + 1). So the sum is half of that; for n = 100 it is 5050.",
+    "lean": {"file": "Gauss.lean", "decl": "two_mul_tri"},
+    "quantities": [{"name": "sum_100", "unit": "1", "source": "eval", "expr": "tri 100"}],
+    "bindings": [
+      {"id": "g.formula.card", "quantity": "sum_100", "relation": "within",
+       "plain_words": "The formula on the 'Lean checks it' card is exactly the statement Lean printed (not retyped).",
+       "measure": {"kind": "text_is_statement", "target": "lean_stmt"}},
+      {"id": "g.formula.payoff", "quantity": "sum_100", "relation": "within",
+       "plain_words": "The payoff number for n = 100 is what Lean computes for 1 + 2 + ... + 100.",
+       "measure": {"kind": "text_equals", "target": "payoff"}}
+    ]
+  }
+]
